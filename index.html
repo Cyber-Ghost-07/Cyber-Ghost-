@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TM-Syntax | Digital Solutions</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4; /* fallback color if image doesn't load */
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #0a0a23;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00bfff;
+        }
+
+        /* Hero Section with Background Image */
+        .hero {
+            position: relative; /* needed for overlay */
+            background-image: url('1.png'); /* <-- EDIT: Replace with your image filename */
+            background-size: cover;       /* image fills the section */
+            background-position: center;  /* center the image */
+            background-repeat: no-repeat; /* no tiling */
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        /* Optional dark overlay to make text readable */
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: rgba(0,0,0,0.5); /* adjust transparency (0.5 = 50%) */
+        }
+
+        .hero h1, .hero p, .hero button {
+            position: relative;
+            z-index: 1; /* keeps text above overlay */
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            background-color: #00bfff;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background-color: #009acd;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .services, .portfolio {
+            background-color: white;
+        }
+
+        .service-box, .portfolio-box {
+            display: inline-block;
+            width: 250px;
+            margin: 20px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Contact */
+        .contact input, .contact textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        .contact button {
+            padding: 10px 20px;
+            background-color: #0a0a23;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: #00bfff;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a0a23;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            .service-box, .portfolio-box {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+    <h1>Welcome to TM-Syntax</h1>
+    <p>Building Smart Digital Solutions for Modern Businesses</p>
+    <button onclick="document.getElementById('contact').scrollIntoView();">
+        Get in Touch
+    </button>
+</div>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About TM-Syntax</h2>
+    <p>
+        TM-Syntax is a modern technology company focused on website development,
+        app development, and digital innovation. We help businesses grow online
+        with clean, powerful, and professional digital solutions.
+    </p>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-box">
+        <h3>Website Development</h3>
+        <p>Modern, responsive and fast websites for businesses.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>App Development</h3>
+        <p>Custom web and mobile applications tailored to your needs.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Graphic Design</h3>
+        <p>Professional logos, branding and digital designs.</p>
+    </div>
+
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="portfolio">
+    <h2>Our Projects</h2>
+
+    <div class="portfolio-box">
+        <h3>School Study Platform</h3>
+        <p>A learning platform for A-Level students.</p>
+    </div>
+
+    <div class="portfolio-box">
+        <h3>Business Website</h3>
+        <p>A modern business portfolio website.</p>
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <p>📞 Phone: 078 186 7484</p>
+<p>📨 Email: makonitakunda744@gmail.com or takundamakoni407@gmail.com</p>
+    <p>📍 Location: 3879 King Lobengula, Lupane , Zimbabwe</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <textarea rows="5" placeholder="Your Message" required></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2026 TM-Syntax | All Rights Reserved
+</footer>
+
+</body>
+</html>
